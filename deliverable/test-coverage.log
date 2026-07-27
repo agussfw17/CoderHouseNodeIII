@@ -1,0 +1,25 @@
+> coderhouse-node-iii-adoptions@1.0.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v4.1.10 C:/Users/Karata/Desktop/CoderHouse/CoderHouseNodeIII
+      Coverage enabled with v8
+
+
+ Test Files  2 passed (2)
+      Tests  30 passed (30)
+   Start at  20:52:45
+   Duration  6.73s (transform 118ms, setup 0ms, import 5.09s, tests 514ms, environment 0ms)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 100% ( 127/127 )
+Branches     : 100% ( 55/55 )
+Functions    : 100% ( 31/31 )
+Lines        : 100% ( 119/119 )
+================================================================================

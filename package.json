@@ -1,0 +1,26 @@
+{
+  "name": "coderhouse-node-iii-adoptions",
+  "version": "1.0.0",
+  "description": "API REST de adopciones con tests funcionales y Docker",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "deliverable": "node scripts/build-deliverable.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.10",
+    "supertest": "^7.1.1",
+    "vitest": "^4.1.10"
+  }
+}
