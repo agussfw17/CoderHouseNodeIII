@@ -3,4 +3,3 @@ coverage/
 .env
 *.log
 !deliverable/*.log
-deliverable/*.docx
